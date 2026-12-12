@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CINDERFOLIO — unplayed cards age, flare, and burn out</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #160a04; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game { display: block; touch-action: none; cursor: pointer; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Cinderfolio: a roguelike deckbuilder. Climb a map of rooms through three acts, play cards from your hand with an energy counter against enemies with telegraphed intents, and hold unplayed cards to age them stronger before they flare and burn out."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
